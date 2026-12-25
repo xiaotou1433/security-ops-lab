@@ -7,7 +7,8 @@
 | 目录 | 干什么 |
 | --- | --- |
 | [01-ssh-log-analyzer](01-ssh-log-analyzer/) | 解析 auth.log，统计 SSH 登录成功/失败，找出疑似爆破的来源 IP |
+| [02-nginx-attack-log-analyzer](02-nginx-attack-log-analyzer/) | 解析 Nginx access.log，识别 SQL 注入、XSS、目录遍历、扫描器等可疑请求 |
 
-后面计划做的: Nginx 攻击日志分析、端口扫描、文件完整性监控、Windows 登录日志分析、DNS 流量分析、资产指纹、告警研判报告。做完一个往这里加一个。
+后面计划做的: 端口扫描、文件完整性监控、Windows 登录日志分析、DNS 流量分析、资产指纹、告警研判报告。做完一个往这里加一个。
 
 说明: 扫描类工具只对自己有授权的目标使用。样例数据都是自己编的，不含真实 IP 和账号信息。
