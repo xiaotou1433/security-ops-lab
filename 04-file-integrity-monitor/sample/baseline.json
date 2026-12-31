@@ -1,0 +1,14 @@
+{
+  "app.js": {
+    "sha256": "f81cab0cd39481019d1907890bb463c0edfb9735117fb2c1744e5e49f67ec3f9",
+    "size": 35
+  },
+  "index.html": {
+    "sha256": "b6e61be64f84b97e3545613d05dd20a95462154c377f479cb39fcaaf3c7b4682",
+    "size": 307
+  },
+  "style.css": {
+    "sha256": "b152acd15e8aae429b3015736837a3da3834c2e3b6d0a769b4e723d4e4a1c881",
+    "size": 47
+  }
+}
